@@ -14,3 +14,4 @@ javadoc MojaKlasa.java
 javadoc *.java
 ```
 ## Wynik
+Tutaj uczeń prezentuje screen z wynikiem działania w/w polecenia wykonanego na swoim komputerze

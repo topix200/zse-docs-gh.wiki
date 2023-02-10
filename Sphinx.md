@@ -17,3 +17,4 @@ sphinx-build -b [format] [sourcedir] [builddir]
 sphinx-build -b html katalogKlas mojaDokumentacja
 ```
 ## Wynik
+Tutaj uczeń prezentuje screen z wynikiem działania w/w polecenia wykonanego na swoim komputerze

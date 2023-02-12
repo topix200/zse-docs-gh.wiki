@@ -1,7 +1,7 @@
 # Autor
 3pt5 Paweł Pakos
  
-E-mail: Paweł.Pakos@zsegw.pl
+E-mail: (mailto:Paweł.Pakos@zsegw.pl)
 
 Phone: 123-456-789
 
